@@ -2,11 +2,14 @@
 
 Página: https://runmand.github.io/painel-60-dias-estudo/
 
+PDF: [Painel-Oncologia_regra_de_negocio.pdf](Painel-Oncologia_regra_de_negocio.pdf)
+
 Descrição técnica de como o Painel-Oncologia mede, no SUS, o prazo de 60 dias da Lei 12.732/2012.
 
 ## O que tem
 - Fontes, chave do caso, datas, classificação e desempates
 - As 36 regras resumidas, da versão 2.1 do documento, de 28/05/2021
+- Bases e tabelas de origem, perguntas para o DATASUS e o que falta para o novo painel
 - O que mudou nos sistemas e pontos de atenção na regra
 - Dados do Tabnet e comparação com o SIH
 
