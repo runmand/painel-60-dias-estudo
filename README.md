@@ -1,21 +1,19 @@
-# Painel de 60 dias: material de estudo
-
-Site de estudo sobre o Painel-Oncologia, que acompanha no SUS o prazo da Lei 12.732/2012 (Lei dos 60 Dias).
+# Painel-Oncologia: a regra de negócio
 
 Página: https://runmand.github.io/painel-60-dias-estudo/
 
-O site é um arquivo só, `index.html`, e abre direto no navegador.
+Descrição técnica de como o Painel-Oncologia mede, no SUS, o prazo de 60 dias da Lei 12.732/2012.
 
 ## O que tem
-- A lei, o funcionamento do painel e as regras de negócio resumidas
-- Números por ano, estado, câncer, hospital e município
-- A comparação entre painel e SIH, que mostra cirurgias ausentes a partir de 2024
-- Limites do dado, passo a passo do Tabnet, exercícios e quiz
+- Fontes, chave do caso, datas, classificação e desempates
+- As 36 regras resumidas, da versão 2.1 do documento, de 28/05/2021
+- O que mudou nos sistemas e pontos de atenção na regra
+- Dados do Tabnet e comparação com o SIH
 
 ## Dados
 Tabnet/DATASUS, Painel-Oncologia atualizado em 15/12/2026 e consultado em 22/12/2026. As demais fontes estão no fim da página.
 
-Material de estudo, sem vínculo oficial com o Ministério da Saúde, o INCA ou o DATASUS.
+Material sem vínculo oficial com o Ministério da Saúde, o INCA ou o DATASUS.
 
 ## Publicação
 O GitHub Pages publica a branch `main`, pasta raiz. Cada envio atualiza a página em um ou dois minutos.
