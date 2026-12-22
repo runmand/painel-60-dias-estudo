@@ -16,3 +16,6 @@ O site é um arquivo só, `index.html`, e abre direto no navegador.
 Tabnet/DATASUS, Painel-Oncologia atualizado em 15/12/2026 e consultado em 22/12/2026. As demais fontes estão no fim da página.
 
 Material de estudo, sem vínculo oficial com o Ministério da Saúde, o INCA ou o DATASUS.
+
+## Publicação
+O GitHub Pages publica a branch `main`, pasta raiz. Cada envio atualiza a página em um ou dois minutos.
