@@ -13,6 +13,7 @@ Descrição técnica de como o Painel-Oncologia mede, no SUS, o prazo de 60 dias
 - As 36 regras resumidas, da versão 2.1 do documento, de 28/05/2021
 - Os campos da APAC, de químio e rádio, e outras fontes possíveis
 - Bases e tabelas de origem, perguntas para o DATASUS e o que falta para o novo painel
+- Os dois prazos da lei: o que já se mede dos 60 dias e o que falta para os 30
 - Por que há casos sem informação de tratamento, mudanças propostas no Tabnet, funcionalidades do novo painel e o que falta receber
 - O que mudou nos sistemas e pontos de atenção na regra
 - Dados do Tabnet por estado, câncer, município e hospital, e comparação das cirurgias com o SIH
