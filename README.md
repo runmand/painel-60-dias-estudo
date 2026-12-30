@@ -2,6 +2,8 @@
 
 Página: https://runmand.github.io/painel-60-dias-estudo/
 
+Relatório das datas da APAC: https://runmand.github.io/painel-60-dias-estudo/datas-apac/
+
 PDF: [Painel-Oncologia_regra_de_negocio.pdf](Painel-Oncologia_regra_de_negocio.pdf)
 
 Descrição técnica de como o Painel-Oncologia mede, no SUS, o prazo de 60 dias da Lei 12.732/2012.
